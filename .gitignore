@@ -1,0 +1,5 @@
+# Fichiers produits par Visual Studio
+.vs/
+x64/
+Build/
+*.aps
