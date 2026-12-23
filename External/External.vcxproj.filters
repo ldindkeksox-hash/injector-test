@@ -15,32 +15,32 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="FiveM\Main.cpp">
+    <ClCompile Include="injector test\Main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Dependencies\Utils\LoadLibraryA\Injector.cpp">
+    <ClCompile Include="injector test\Dependencies\Utils\LoadLibraryA\Injector.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="FiveM\Dependencies\Colors\Colors.h">
+    <ClInclude Include="injector test\Dependencies\Colors\Colors.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Utils\Direct_Syscalls\Direct_Syscalls.h">
+    <ClInclude Include="injector test\Dependencies\Utils\Direct_Syscalls\Direct_Syscalls.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Utils\Singleton.h">
+    <ClInclude Include="injector test\Dependencies\Utils\Singleton.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Utils\LoadLibraryA\Injector.h">
+    <ClInclude Include="injector test\Dependencies\Utils\LoadLibraryA\Injector.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Includes.h">
+    <ClInclude Include="injector test\Dependencies\Includes.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <MASM Include="FiveM\Dependencies\Utils\Direct_Syscalls\Direct_Syscalls.asm">
+    <MASM Include="injector test\Dependencies\Utils\Direct_Syscalls\Direct_Syscalls.asm">
       <Filter>Source Files</Filter>
     </MASM>
   </ItemGroup>

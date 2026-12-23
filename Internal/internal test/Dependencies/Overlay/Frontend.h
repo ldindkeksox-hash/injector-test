@@ -1,8 +1,6 @@
 #pragma once
 
 #include "Includes.h"
-#include "esp_preview.h"
-#include "font.h"
 
 /*
 

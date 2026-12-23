@@ -19,59 +19,59 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="FiveM\Dependencies\Core\Core.cpp" />
-    <ClCompile Include="FiveM\Dependencies\Core\Engine\Engine.cpp" />
-    <ClCompile Include="FiveM\Dependencies\Core\Engine\Entities\CObject.cpp" />
-    <ClCompile Include="FiveM\Dependencies\Core\Engine\Entities\CPed.cpp" />
-    <ClCompile Include="FiveM\Dependencies\Core\Engine\Entities\CVehicle.cpp" />
-    <ClCompile Include="FiveM\Dependencies\Core\Engine\Invoker\Invoker.cpp" />
-    <ClCompile Include="FiveM\Dependencies\Overlay\Backend\Backend.cpp" />
-    <ClCompile Include="FiveM\Dependencies\Overlay\Framework\Ext\imgui_impl_dx11.cpp" />
-    <ClCompile Include="FiveM\Dependencies\Overlay\Framework\Ext\imgui_impl_win32.cpp" />
-    <ClCompile Include="FiveM\Dependencies\Overlay\Framework\imgui.cpp" />
-    <ClCompile Include="FiveM\Dependencies\Overlay\Framework\imgui_demo.cpp" />
-    <ClCompile Include="FiveM\Dependencies\Overlay\Framework\imgui_draw.cpp" />
-    <ClCompile Include="FiveM\Dependencies\Overlay\Framework\imgui_tables.cpp" />
-    <ClCompile Include="FiveM\Dependencies\Overlay\Framework\imgui_widgets.cpp" />
-    <ClCompile Include="FiveM\Dependencies\Overlay\Frontend.cpp" />
-    <ClCompile Include="FiveM\Dependencies\Utils\Meowmery\Meowmery.cpp" />
-    <ClCompile Include="FiveM\dllmain.cpp" />
-    <ClCompile Include="FiveM\Functions\Functions.cpp" />
-    <ClCompile Include="FiveM\Functions\Visuals\Visuals.cpp" />
+    <ClCompile Include="internal test\Dependencies\Core\Core.cpp" />
+    <ClCompile Include="internal test\Dependencies\Core\Engine\Engine.cpp" />
+    <ClCompile Include="internal test\Dependencies\Core\Engine\Entities\CObject.cpp" />
+    <ClCompile Include="internal test\Dependencies\Core\Engine\Entities\CPed.cpp" />
+    <ClCompile Include="internal test\Dependencies\Core\Engine\Entities\CVehicle.cpp" />
+    <ClCompile Include="internal test\Dependencies\Core\Engine\Invoker\Invoker.cpp" />
+    <ClCompile Include="internal test\Dependencies\Overlay\Backend\Backend.cpp" />
+    <ClCompile Include="internal test\Dependencies\Overlay\Framework\Ext\imgui_impl_dx11.cpp" />
+    <ClCompile Include="internal test\Dependencies\Overlay\Framework\Ext\imgui_impl_win32.cpp" />
+    <ClCompile Include="internal test\Dependencies\Overlay\Framework\imgui.cpp" />
+    <ClCompile Include="internal test\Dependencies\Overlay\Framework\imgui_demo.cpp" />
+    <ClCompile Include="internal test\Dependencies\Overlay\Framework\imgui_draw.cpp" />
+    <ClCompile Include="internal test\Dependencies\Overlay\Framework\imgui_tables.cpp" />
+    <ClCompile Include="internal test\Dependencies\Overlay\Framework\imgui_widgets.cpp" />
+    <ClCompile Include="internal test\Dependencies\Overlay\Frontend.cpp" />
+    <ClCompile Include="internal test\Dependencies\Utils\Meowmery\Meowmery.cpp" />
+    <ClCompile Include="internal test\dllmain.cpp" />
+    <ClCompile Include="internal test\Functions\Functions.cpp" />
+    <ClCompile Include="internal test\Functions\Visuals\Visuals.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="FiveM\Dependencies\Core\Core.h" />
-    <ClInclude Include="FiveM\Dependencies\Core\Engine\Engine.h" />
-    <ClInclude Include="FiveM\Dependencies\Core\Engine\Entities\CObject.h" />
-    <ClInclude Include="FiveM\Dependencies\Core\Engine\Entities\CPed.h" />
-    <ClInclude Include="FiveM\Dependencies\Core\Engine\Entities\CVehicle.h" />
-    <ClInclude Include="FiveM\Dependencies\Core\Engine\Invoker\Invoker.h" />
-    <ClInclude Include="FiveM\Dependencies\Core\Engine\Entities\Pools.h" />
-    <ClInclude Include="FiveM\Dependencies\Includes.h" />
-    <ClInclude Include="FiveM\Dependencies\Overlay\Backend\Backend.h" />
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\Backend\imgui_impl_dx11.h" />
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\Backend\imgui_impl_win32.h" />
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\Ext\imgui_impl_dx11.h" />
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\Ext\imgui_impl_win32.h" />
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\imconfig.h" />
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\imgui.h" />
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\imgui_internal.h" />
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\imstb_rectpack.h" />
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\imstb_textedit.h" />
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\imstb_truetype.h" />
-    <ClInclude Include="FiveM\Dependencies\Overlay\Frontend.h" />
-    <ClInclude Include="FiveM\Dependencies\Overlay\Hook.h" />
-    <ClInclude Include="FiveM\Dependencies\Utils\Meowmery\Meowmery.h" />
-    <ClInclude Include="FiveM\Dependencies\Utils\Meowmery\Spoof Call\Spoof_Call.h" />
-    <ClInclude Include="FiveM\Dependencies\Utils\Singleton.h" />
-    <ClInclude Include="FiveM\Dependencies\Utils\Meowmery\Direct Syscalls\Direct_Syscalls.h" />
-    <ClInclude Include="FiveM\Dependencies\Utils\Xor.h" />
-    <ClInclude Include="FiveM\Functions\Functions.h" />
-    <ClInclude Include="FiveM\Functions\Visuals\Visuals.h" />
+    <ClInclude Include="internal test\Dependencies\Core\Core.h" />
+    <ClInclude Include="internal test\Dependencies\Core\Engine\Engine.h" />
+    <ClInclude Include="internal test\Dependencies\Core\Engine\Entities\CObject.h" />
+    <ClInclude Include="internal test\Dependencies\Core\Engine\Entities\CPed.h" />
+    <ClInclude Include="internal test\Dependencies\Core\Engine\Entities\CVehicle.h" />
+    <ClInclude Include="internal test\Dependencies\Core\Engine\Invoker\Invoker.h" />
+    <ClInclude Include="internal test\Dependencies\Core\Engine\Entities\Pools.h" />
+    <ClInclude Include="internal test\Dependencies\Includes.h" />
+    <ClInclude Include="internal test\Dependencies\Overlay\Backend\Backend.h" />
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\Backend\imgui_impl_dx11.h" />
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\Backend\imgui_impl_win32.h" />
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\Ext\imgui_impl_dx11.h" />
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\Ext\imgui_impl_win32.h" />
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\imconfig.h" />
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\imgui.h" />
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\imgui_internal.h" />
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\imstb_rectpack.h" />
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\imstb_textedit.h" />
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\imstb_truetype.h" />
+    <ClInclude Include="internal test\Dependencies\Overlay\Frontend.h" />
+    <ClInclude Include="internal test\Dependencies\Overlay\Hook.h" />
+    <ClInclude Include="internal test\Dependencies\Utils\Meowmery\Meowmery.h" />
+    <ClInclude Include="internal test\Dependencies\Utils\Meowmery\Spoof Call\Spoof_Call.h" />
+    <ClInclude Include="internal test\Dependencies\Utils\Singleton.h" />
+    <ClInclude Include="internal test\Dependencies\Utils\Meowmery\Direct Syscalls\Direct_Syscalls.h" />
+    <ClInclude Include="internal test\Dependencies\Utils\Xor.h" />
+    <ClInclude Include="internal test\Functions\Functions.h" />
+    <ClInclude Include="internal test\Functions\Visuals\Visuals.h" />
   </ItemGroup>
   <ItemGroup>
-    <MASM Include="FiveM\Dependencies\Utils\Meowmery\Direct Syscalls\Direct_Syscalls.asm" />
-    <MASM Include="FiveM\Dependencies\Utils\Meowmery\Spoof Call\Spoof_Call.asm" />
+    <MASM Include="internal test\Dependencies\Utils\Meowmery\Direct Syscalls\Direct_Syscalls.asm" />
+    <MASM Include="internal test\Dependencies\Utils\Meowmery\Spoof Call\Spoof_Call.asm" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
@@ -127,7 +127,7 @@
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
-    <IncludePath>$(DXSDK_DIR)Include;$(ProjectDir)FiveM;$(ProjectDir)FiveM\Dependencies;$(ProjectDir)FiveM\Dependencies\Utils;$(ProjectDir)FiveM\Dependencies\Utils\Meowmery;$(ProjectDir)FiveM\Dependencies\Utils\Meowmery\Direct Syscalls;$(ProjectDir)FiveM\Dependencies\Utils\Meowmery\Spoof Call;$(ProjectDir)FiveM\Dependencies\Core;$(ProjectDir)FiveM\Dependencies\Core\Engine;$(ProjectDir)FiveM\Dependencies\Core\Engine\Entities;$(ProjectDir)FiveM\Dependencies\Core\Engine\Invoker;$(ProjectDir)FiveM\Dependencies\Overlay;$(ProjectDir)FiveM\Dependencies\Overlay\Framework;$(ProjectDir)FiveM\Dependencies\Overlay\Framework\Ext;$(ProjectDir)FiveM\Dependencies\Overlay\Backend;$(ProjectDir)FiveM\Functions;$(ProjectDir)FiveM\Functions\Visuals;$(IncludePath)</IncludePath>
+    <IncludePath>$(DXSDK_DIR)Include;$(ProjectDir)internal test;$(ProjectDir)internal test\Dependencies;$(ProjectDir)internal test\Dependencies\Utils;$(ProjectDir)internal test\Dependencies\Utils\Meowmery;$(ProjectDir)internal test\Dependencies\Utils\Meowmery\Direct Syscalls;$(ProjectDir)internal test\Dependencies\Utils\Meowmery\Spoof Call;$(ProjectDir)internal test\Dependencies\Core;$(ProjectDir)internal test\Dependencies\Core\Engine;$(ProjectDir)internal test\Dependencies\Core\Engine\Entities;$(ProjectDir)internal test\Dependencies\Core\Engine\Invoker;$(ProjectDir)internal test\Dependencies\Overlay;$(ProjectDir)internal test\Dependencies\Overlay\Framework;$(ProjectDir)internal test\Dependencies\Overlay\Framework\Ext;$(ProjectDir)internal test\Dependencies\Overlay\Backend;$(ProjectDir)internal test\Functions;$(ProjectDir)internal test\Functions\Visuals;$(IncludePath)</IncludePath>
     <LibraryPath>$(DXSDK_DIR)Lib\x64;$(LibraryPath)</LibraryPath>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">

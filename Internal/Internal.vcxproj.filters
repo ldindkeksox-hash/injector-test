@@ -15,155 +15,155 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="FiveM\dllmain.cpp">
+    <ClCompile Include="internal test\dllmain.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Dependencies\Core\Core.cpp">
+    <ClCompile Include="internal test\Dependencies\Core\Core.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Dependencies\Overlay\Framework\imgui.cpp">
+    <ClCompile Include="internal test\Dependencies\Overlay\Framework\imgui.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Dependencies\Overlay\Framework\imgui_draw.cpp">
+    <ClCompile Include="internal test\Dependencies\Overlay\Framework\imgui_draw.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Dependencies\Overlay\Framework\imgui_widgets.cpp">
+    <ClCompile Include="internal test\Dependencies\Overlay\Framework\imgui_widgets.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Dependencies\Utils\Meowmery\Meowmery.cpp">
+    <ClCompile Include="internal test\Dependencies\Utils\Meowmery\Meowmery.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Dependencies\Overlay\Framework\Ext\imgui_impl_dx11.cpp">
+    <ClCompile Include="internal test\Dependencies\Overlay\Framework\Ext\imgui_impl_dx11.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Dependencies\Overlay\Framework\Ext\imgui_impl_win32.cpp">
+    <ClCompile Include="internal test\Dependencies\Overlay\Framework\Ext\imgui_impl_win32.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Dependencies\Overlay\Backend\Backend.cpp">
+    <ClCompile Include="internal test\Dependencies\Overlay\Backend\Backend.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Dependencies\Core\Engine\Engine.cpp">
+    <ClCompile Include="internal test\Dependencies\Core\Engine\Engine.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Dependencies\Overlay\Frontend.cpp">
+    <ClCompile Include="internal test\Dependencies\Overlay\Frontend.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Functions\Visuals\Visuals.cpp">
+    <ClCompile Include="internal test\Functions\Visuals\Visuals.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Dependencies\Core\Engine\Entities\CPed.cpp">
+    <ClCompile Include="internal test\Dependencies\Core\Engine\Entities\CPed.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Dependencies\Core\Engine\Entities\CVehicle.cpp">
+    <ClCompile Include="internal test\Dependencies\Core\Engine\Entities\CVehicle.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Dependencies\Core\Engine\Entities\CObject.cpp">
+    <ClCompile Include="internal test\Dependencies\Core\Engine\Entities\CObject.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Dependencies\Core\Engine\Invoker\Invoker.cpp">
+    <ClCompile Include="internal test\Dependencies\Core\Engine\Invoker\Invoker.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Functions\Functions.cpp">
+    <ClCompile Include="internal test\Functions\Functions.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Dependencies\Overlay\Framework\imgui_tables.cpp">
+    <ClCompile Include="internal test\Dependencies\Overlay\Framework\imgui_tables.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="FiveM\Dependencies\Overlay\Framework\imgui_demo.cpp">
+    <ClCompile Include="internal test\Dependencies\Overlay\Framework\imgui_demo.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="FiveM\Dependencies\Utils\Singleton.h">
+    <ClInclude Include="internal test\Dependencies\Utils\Singleton.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Utils\Meowmery\Direct Syscalls\Direct_Syscalls.h">
+    <ClInclude Include="internal test\Dependencies\Utils\Meowmery\Direct Syscalls\Direct_Syscalls.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Includes.h">
+    <ClInclude Include="internal test\Dependencies\Includes.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Core\Core.h">
+    <ClInclude Include="internal test\Dependencies\Core\Core.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\imconfig.h">
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\imconfig.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\imgui.h">
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\imgui.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\imgui_internal.h">
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\imgui_internal.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\imstb_rectpack.h">
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\imstb_rectpack.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\imstb_textedit.h">
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\imstb_textedit.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\imstb_truetype.h">
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\imstb_truetype.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\Backend\imgui_impl_dx11.h">
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\Backend\imgui_impl_dx11.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\Backend\imgui_impl_win32.h">
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\Backend\imgui_impl_win32.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Utils\Meowmery\Spoof Call\Spoof_Call.h">
+    <ClInclude Include="internal test\Dependencies\Utils\Meowmery\Spoof Call\Spoof_Call.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Utils\Meowmery\Meowmery.h">
+    <ClInclude Include="internal test\Dependencies\Utils\Meowmery\Meowmery.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\Ext\imgui_impl_dx11.h">
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\Ext\imgui_impl_dx11.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Overlay\Framework\Ext\imgui_impl_win32.h">
+    <ClInclude Include="internal test\Dependencies\Overlay\Framework\Ext\imgui_impl_win32.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Overlay\Backend\Backend.h">
+    <ClInclude Include="internal test\Dependencies\Overlay\Backend\Backend.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Core\Engine\Engine.h">
+    <ClInclude Include="internal test\Dependencies\Core\Engine\Engine.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Core\Engine\Invoker\Invoker.h">
+    <ClInclude Include="internal test\Dependencies\Core\Engine\Invoker\Invoker.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Overlay\Frontend.h">
+    <ClInclude Include="internal test\Dependencies\Overlay\Frontend.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Utils\Xor.h">
+    <ClInclude Include="internal test\Dependencies\Utils\Xor.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Functions\Visuals\Visuals.h">
+    <ClInclude Include="internal test\Functions\Visuals\Visuals.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Overlay\Hook.h">
+    <ClInclude Include="internal test\Dependencies\Overlay\Hook.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Core\Engine\Entities\Pools.h">
+    <ClInclude Include="internal test\Dependencies\Core\Engine\Entities\Pools.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Core\Engine\Entities\CPed.h">
+    <ClInclude Include="internal test\Dependencies\Core\Engine\Entities\CPed.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Core\Engine\Entities\CVehicle.h">
+    <ClInclude Include="internal test\Dependencies\Core\Engine\Entities\CVehicle.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Dependencies\Core\Engine\Entities\CObject.h">
+    <ClInclude Include="internal test\Dependencies\Core\Engine\Entities\CObject.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="FiveM\Functions\Functions.h">
+    <ClInclude Include="internal test\Functions\Functions.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <MASM Include="FiveM\Dependencies\Utils\Meowmery\Direct Syscalls\Direct_Syscalls.asm">
+    <MASM Include="internal test\Dependencies\Utils\Meowmery\Direct Syscalls\Direct_Syscalls.asm">
       <Filter>Source Files</Filter>
     </MASM>
-    <MASM Include="FiveM\Dependencies\Utils\Meowmery\Spoof Call\Spoof_Call.asm">
+    <MASM Include="internal test\Dependencies\Utils\Meowmery\Spoof Call\Spoof_Call.asm">
       <Filter>Source Files</Filter>
     </MASM>
   </ItemGroup>

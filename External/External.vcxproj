@@ -72,7 +72,7 @@
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
-    <IncludePath>$(ProjectDir)FiveM;$(ProjectDir)FiveM\Dependencies;$(ProjectDir)FiveM\Dependencies\Colors;$(ProjectDir)FiveM\Dependencies\Utils;$(ProjectDir)FiveM\Dependencies\Utils\Direct_Syscalls;$(ProjectDir)FiveM\Dependencies\Utils\LoadLibraryA;$(IncludePath)</IncludePath>
+    <IncludePath>$(ProjectDir)injector test;$(ProjectDir)injector test\Dependencies;$(ProjectDir)injector test\Dependencies\Colors;$(ProjectDir)injector test\Dependencies\Utils;$(ProjectDir)injector test\Dependencies\Utils\Direct_Syscalls;$(ProjectDir)injector test\Dependencies\Utils\LoadLibraryA;$(IncludePath)</IncludePath>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <ClCompile>
@@ -133,18 +133,18 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="FiveM\Dependencies\Utils\LoadLibraryA\Injector.cpp" />
-    <ClCompile Include="FiveM\Main.cpp" />
+    <ClCompile Include="injector test\Dependencies\Utils\LoadLibraryA\Injector.cpp" />
+    <ClCompile Include="injector test\Main.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="FiveM\Dependencies\Colors\Colors.h" />
-    <ClInclude Include="FiveM\Dependencies\Includes.h" />
-    <ClInclude Include="FiveM\Dependencies\Utils\Direct_Syscalls\Direct_Syscalls.h" />
-    <ClInclude Include="FiveM\Dependencies\Utils\LoadLibraryA\Injector.h" />
-    <ClInclude Include="FiveM\Dependencies\Utils\Singleton.h" />
+    <ClInclude Include="injector test\Dependencies\Colors\Colors.h" />
+    <ClInclude Include="injector test\Dependencies\Includes.h" />
+    <ClInclude Include="injector test\Dependencies\Utils\Direct_Syscalls\Direct_Syscalls.h" />
+    <ClInclude Include="injector test\Dependencies\Utils\LoadLibraryA\Injector.h" />
+    <ClInclude Include="injector test\Dependencies\Utils\Singleton.h" />
   </ItemGroup>
   <ItemGroup>
-    <MASM Include="FiveM\Dependencies\Utils\Direct_Syscalls\Direct_Syscalls.asm" />
+    <MASM Include="injector test\Dependencies\Utils\Direct_Syscalls\Direct_Syscalls.asm" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
